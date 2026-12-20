@@ -9,9 +9,6 @@ using UnityEngine;
 public class UtilsClass
 {
 
-
-
-
         //Inspired by CodeMonkey
     public static TextMesh CreateWorldText(string text, Transform parent, Vector3 localPosition, 
                                                                         int fontSize, Color color, TextAnchor textAnchor, TextAlignment textAlignment, int sortingOrder) { 

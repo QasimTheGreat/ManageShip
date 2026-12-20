@@ -9,7 +9,7 @@ public class PlayerMovement : MonoBehaviour
     //https://www.youtube.com/watch?v=vcDaQy3wBeU
     // how fast
     public float moveSpeed;
-    
+
 
     private Rigidbody2D rb;
 
@@ -30,18 +30,24 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate() {
         rb.linearVelocity = new Vector3(x * moveSpeed, y * moveSpeed);
-        
+
     }
 
-    
+
 
     private void GetInput() {
         x = Input.GetAxisRaw("Horizontal");
-        y  = Input.GetAxisRaw("Vertical");
+        y = Input.GetAxisRaw("Vertical");
 
 
 
         input = new Vector2(x, y);
         input.Normalize();
+    }
+
+    public Vector2 GetPlayerPosition() {
+        return rb.position;
+
+        
     }
 }
